@@ -2,6 +2,8 @@
 
 Parser for [artificialanalysis.ai](https://artificialanalysis.ai) — extracts AI model data (pricing, benchmarks, speed) **without an API key**.
 
+> **Note:** No Artificial Analysis data is distributed with this repository. Running these parsers and complying with [artificialanalysis.ai](https://artificialanalysis.ai)'s terms is the user's own responsibility.
+
 ## Why?
 
 The idea started from [demianarc/artificialanalysisscrapper](https://github.com/demianarc/artificialanalysisscrapper) — a Python scraper that fetched model data from the Artificial Analysis Next.js RSC endpoint. It was a clever approach: the site's React Server Components stream exposed the full dataset (`hostsModels`) in a single 10 MB response, no authentication needed.
